@@ -157,9 +157,10 @@
     },
     "https://www.gnb.ca/en/topic/family-home-community/immigration/important-notices.html": {
       "baseline": "215c26e8933f4f0e",
-      "current": "215c26e8933f4f0e",
-      "status": "unchanged",
-      "acceptedOn": "2026-10-28"
+      "current": "3fae5d219a05c28a",
+      "status": "changed",
+      "acceptedOn": "2026-10-28",
+      "changedOn": "2026-12-02"
     },
     "https://www.gnb.ca/en/topic/family-home-community/immigration/provincial-nominee-program/express-entry-stream.html": {
       "baseline": "94d26d5331d480c8",
@@ -175,9 +176,10 @@
     },
     "https://www.gnb.ca/en/topic/family-home-community/immigration/provincial-nominee-program/strategic-initiative.html": {
       "baseline": "7ac2d2dc6bdb3551",
-      "current": "7ac2d2dc6bdb3551",
-      "status": "unchanged",
-      "acceptedOn": "2026-10-28"
+      "current": "d48b822d29f5e071",
+      "status": "changed",
+      "acceptedOn": "2026-10-28",
+      "changedOn": "2026-12-02"
     },
     "https://www.gov.nl.ca/immigration/files/4.-Express-Entry-Skilled-Worker-Category-Eligibility-Criteria.pdf": {
       "baseline": "a6303c04c84deb20",
@@ -193,7 +195,7 @@
     },
     "https://www.gov.nl.ca/immigration/invitations-to-apply-updates/": {
       "baseline": "f15094bedc3a2cdb",
-      "current": "194b27188efa3eff",
+      "current": "ddd89f778ebb5148",
       "status": "changed",
       "acceptedOn": "2026-11-09",
       "changedOn": "2026-11-10"
@@ -201,10 +203,9 @@
     "https://www.immigratenwt.ca/expression-interest": {
       "baseline": "ad42bd5511ae4d65",
       "current": "0ef29aee01de9bd9",
-      "status": "unreachable",
+      "status": "changed",
       "acceptedOn": "2026-10-28",
-      "changedOn": "2026-11-23",
-      "unreachableSince": "2026-12-01"
+      "changedOn": "2026-12-02"
     },
     "https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates": {
       "baseline": "645a25d200a5487d",
