@@ -38,7 +38,7 @@ Immigration New Brunswick is unable to provide processing times for individual a
 You are responsible for maintaining your authorization to work throughout the immigration process.
 New Brunswick Provincial Nominee Program
 Strategic Initiative – Minimum New Brunswick residency requirements
-\r\n"}}" id="text-c8d5660bc6" class="cmp-text">
+\r\n"}}" id="text-00632af2fd" class="cmp-text">
 Strategic Initiative – Minimum New Brunswick residency requirements
 Effective December 1, 2026
 \r\n The minimum New Brunswick residency requirements under the Strategic Initiative have been updated for the Francophone Workers and Francophone Priorities pathways. The requirement for the Francophones Working Remotely pathway has not changed.
@@ -48,7 +48,7 @@ Effective December 1, 2026
 \r\n 12 months for the Francophones Working Remotely pathway
 \r\n \r\n If you have already received an invitation to apply, these changes do not affect your eligibility.
 \r\n If you have an existing expression of interest in the candidate pool, but you do not meet the new requirements, you must withdraw it and submit a new one once eligible.
-\r\n"}}" id="text-387d36deaf" class="cmp-text">
+\r\n"}}" id="text-51651e390e" class="cmp-text">
 Effective December 1, 2026
 The minimum New Brunswick residency requirements under the Strategic Initiative have been updated for the Francophone Workers and Francophone Priorities pathways. The requirement for the Francophones Working Remotely pathway has not changed.
 The minimum residency requirements are now:
@@ -73,21 +73,6 @@ The Private Career College Graduate Pilot was launched in September 2022.
 \r\n"}}" id="text-3f08bd2c13" class="cmp-text">
 The Private Career College Graduate Pilot was launched in September 2022.
 Initially a 3-year project, the pilot has been extended in a limited capacity through to the end of 2027 to offer a potential pathway to international students already registered in specific programs of study who would not have graduated prior to the pilot’s original end date. Please consult the application guide for details.
-Skilled Worker stream – Invitations to apply limited to three sectors
-\r\n"}}" id="text-b5f997a299" class="cmp-text">
-Skilled Worker stream – Invitations to apply limited to three sectors
-Effective May 4, 2026 , and until further notice, all new invitations to apply under the New Brunswick Experience pathway of the New Brunswick Skilled Worker stream will be limited to occupations in the following sectors:
-\n \n health care
-\n education
-\n construction
-\n \n This measure is being implemented due to limited remaining allocation under this stream.
-\n
-\n"}}" id="text-9d7a0eb48a" class="cmp-text">
-Effective May 4, 2026 , and until further notice, all new invitations to apply under the New Brunswick Experience pathway of the New Brunswick Skilled Worker stream will be limited to occupations in the following sectors:
-health care
-education
-construction
-This measure is being implemented due to limited remaining allocation under this stream.
 Skilled Worker and Express Entry streams – NOC and sector restrictions
 \n"}}" id="text-a9ce1312c6" class="cmp-text">
 Skilled Worker and Express Entry streams – NOC and sector restrictions
