@@ -16,14 +16,15 @@ Reporting fraud
 To ensure fair access to the program and maintain processing times, review the document checklist and include all required documents. Failure to include documents will impact processing times while AAIP clarifies your information.
 Overview
 This page provides information on nominations issued and available, applications to be processed, estimated processing times, processing order and priorities and draws.
-All information about nominations issued, nomination allocation distribution, spaces remaining and applications to be processed are subject to change without notice. AAIP reserves the right to redistribute allocations to other streams or pathways at any time.
-In 2026, the Alberta Advantage Immigration Program (AAIP) will prioritize draws and nominations within its worker streams for occupations in key sectors such as health care, technology, construction, manufacturing, aviation, agriculture, and communities designated under the Rural Renewal Stream. While these sectors represent the program’s primary focus areas for the year, they are not an exhaustive list. This guidance is intended to help manage expectations and highlight AAIP’s highest priorities for 2026.
-Last updated: November 18, 2026
+All information about nominations issued, nomination allocation distribution, spaces remaining and applications to be processed are subject to change without notice. The Alberta Advantage Immigration Program (AAIP) reserves the right to redistribute allocations to other streams or pathways at any time.
+In 2026, AAIP will prioritize draws and nominations within its worker streams for occupations in key sectors such as health care, technology, construction, manufacturing, aviation, agriculture, and communities designated under the Rural Renewal Stream. While these sectors represent the program’s primary focus areas for the year, they are not an exhaustive list. This guidance is intended to help manage expectations and highlight AAIP’s highest priorities for 2026.
+Last updated: December 3, 2026
 Processing summary totals
 2026 summary
 Table 1. Process summary totals for 2026
 2026 nomination allocation 2026 nominations issued 2026 nomination spaces remaining Applications to be processed
-6,603 6,440 163 717
+6,603 6,612 0 912
+AAIP has met its allocation for 2026. AAIP issued some nominations under a small Express Entry administrative overage provided by the federal government. Nomination allocation availability and issuance will be updated in early 2027.
 Additional federal spaces
 Additional federal immigration spaces for physicians or Francophones
 Up to 10,000 federal immigration spaces are available across all provincial nominee programs for provinces and territories to nominate practice‑ready physicians or Francophones (in Canada or abroad).
@@ -40,49 +41,49 @@ Francophones 12
 Alberta Opportunity Stream
 Table 3. Alberta Opportunity Stream nomination numbers for 2026
 2026 nomination allocation 2026 nominations issued 2026 nomination spaces remaining Applications to be processed Currently assessing applications received on or before:
-3,562 3,456 106 78 August 31, 2026
+3,497 3,497 0 108 September 16, 2026
 Rural Renewal Stream
 Processing information provided below is an estimate. The processing times for Rural Renewal Stream applications may vary based on several factors, including the consideration of application volumes from Designated Communities.
 Table 4. Rural Renewal Stream nomination numbers for 2026
 2026 nomination allocation 2026 nominations issued 2026 nomination spaces remaining Applications to be processed Currently assessing applications received on or before:
-1,057 940 117 44 November 9, 2026
+1,057 1,057 0 39 November 14, 2026
 Tourism and Hospitality Stream
 Table 5. Tourism and Hospitality Stream nomination numbers for 2026
 2026 nomination allocation 2026 nominations issued 2026 nomination spaces remaining Applications to be processed Currently assessing applications received on or before:
-156 153 3 Less than 10 November 5, 2026
+156 156 0 Less than 10 November 11, 2026
 Dedicated Health Care Pathways
 Table 6. Dedicated Health Care Pathways (Express Entry and non-Express Entry nomination numbers for 2026
 2026 nomination allocation 2026 nominations issued 2026 nomination spaces remaining Applications to be processed Currently assessing applications received on or before:
-518 401 117 21 September 25, 2026
+411 411 0 31 September 25, 2026
 Alberta Express Entry Stream
 Table 7. Alberta Express Entry Stream nomination numbers for 2026
 Nomination allocations may be exceeded under a small Express Entry administrative overage provided by the Government of Canada.
 Pathway or initiative 2026 nomination allocation 2026 nominations issued 2026 nomination spaces remaining Applications to be processed Currently assessing applications received on or before:
-Accelerated Tech Pathway (eligible list of occupations includes jobs that support data centre needs in Alberta) 619 637 See overage note 31 August 18, 2026
-Law Enforcement Pathway 12 Less than 10 Not applicable Less than 10 November 18, 2026
-Priority sector draws and other initiatives (construction, manufacturing, agriculture, aviation, and including skilled trades linked to each sector, etc.) 619 803 See overage note 332 August 10, 2026
+Accelerated Tech Pathway (eligible list of occupations includes jobs that support data centre needs in Alberta) 637 637 See overage note 26 August 29, 2026
+Law Enforcement Pathway 9 Less than 10 Not applicable Less than 10 Not applicable
+Priority sector draws and other initiatives (construction, manufacturing, agriculture, aviation, and including skilled trades linked to each sector, etc.) 795 804 See overage note 491 September 25, 2026
 Entrepreneur Streams
 Table 8. Entrepreneur Streams nomination numbers for 2026
 2026 nomination allocation 2026 nominations issued 2026 nomination spaces remaining Applications in process (varying stages of processing) Currently assessing applications received on or before:
-60 41 19 208 Business applications are evaluated upon receipt
+41 41 0 209 Business applications are evaluated upon receipt
 Timelines for Entrepreneur stream applications vary as each file moves through several stages of review and require comprehensive documentation and verification. Entrepreneur stream applicants have frequent contact with AAIP staff responsible for assessing eligibility for business application approval and nomination.
 Worker expression of interest
 The table below is broken down by the streams or pathways and includes the current number of expressions of interest that are eligible for selection draws.
 Candidates may be invited to apply to a stream or pathway other than the one that they submitted their expression of interest to.
 Table 9. Expression of interest pool
 Stream or pathway of interest identified Number of expressions of interest currently in the selection pool
-Alberta Opportunity Stream 20,300
-Dedicated Health Care Pathways (Express Entry and Non-Express Entry) 1,008
-Rural Renewal Stream 1,163
-Tourism and Hospitality Stream 2,718
+Alberta Opportunity Stream 19,729
+Dedicated Health Care Pathways (Express Entry and Non-Express Entry) 917
+Rural Renewal Stream 1,152
+Tourism and Hospitality Stream 2,620
 Alberta Express Entry Stream:
 Accelerated Tech Pathway
-1,854
+1,804
 Law Enforcement Pathway
 38
 Priority sector draws and other initiatives
-4,619
-Total: 31,700
+4,352
+Total: 30,612
 Draw information
 Information will be updated as draws are conducted. AAIP draws are not regularly scheduled. They are done as needed to address sector needs and provincial priorities.
 EOI score is not the only factor AAIP uses to select candidates for invitation. AAIP considers a variety of factors provided in Worker EOIs to meet program priorities. To protect program integrity AAIP does not disclose recent draw parameters. For general information on Alberta’s labour market, consult the Government of Alberta’s Labour Market Information website .
@@ -90,6 +91,8 @@ Draw information for 2025 is provided in the Alberta Advantage Immigration Progr
 Draw information for 2026 is provided below.
 Table 10. Draw information
 Draw date Worker stream, pathway, initiative or other focus and selection parameters Minimum score of invited candidates Number of invitations
+December 1, 2026 Alberta Opportunity Stream 57 480
+November 24, 2026 Alberta Express Entry Stream – Priority Sectors (General) 60 437
 November 13, 2026 Alberta Opportunity Stream 55 241
 November 9, 2026 Tourism and Hospitality Stream 72 20
 November 6, 2026 Rural Renewal Stream 51 113

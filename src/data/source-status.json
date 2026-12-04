@@ -14,13 +14,12 @@
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/sor-dors217-eng.html": {
       "baseline": "9ca631aef2e9c563",
-      "current": "53503928d6529d54",
-      "status": "changed",
-      "changedOn": "2026-12-03"
+      "current": "9ca631aef2e9c563",
+      "status": "unchanged"
     },
     "https://immigratemanitoba.com/draws/": {
       "baseline": "67a0d680aafb51ae",
-      "current": "2be885548dceeb4f",
+      "current": "e7c945b9d916005f",
       "status": "changed",
       "acceptedOn": "2026-11-09",
       "changedOn": "2026-11-29"
@@ -69,7 +68,7 @@
     },
     "https://www.alberta.ca/aaip-processing-information": {
       "baseline": "6e8655e7f24f3000",
-      "current": "242cba0371b5250e",
+      "current": "de97b260c4c7141d",
       "status": "changed",
       "acceptedOn": "2026-11-09",
       "changedOn": "2026-11-12"
@@ -204,10 +203,9 @@
     "https://www.immigratenwt.ca/expression-interest": {
       "baseline": "ad42bd5511ae4d65",
       "current": "0ef29aee01de9bd9",
-      "status": "unreachable",
+      "status": "changed",
       "acceptedOn": "2026-10-28",
-      "changedOn": "2026-12-02",
-      "unreachableSince": "2026-12-03"
+      "changedOn": "2026-12-04"
     },
     "https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates": {
       "baseline": "645a25d200a5487d",
@@ -302,7 +300,7 @@
     },
     "https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply": {
       "baseline": "a2df19aece76620b",
-      "current": "b3fbf5efd366782d",
+      "current": "4cdf56920fcaa794",
       "status": "changed",
       "acceptedOn": "2026-11-09",
       "changedOn": "2026-11-14"
