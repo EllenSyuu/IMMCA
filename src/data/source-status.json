@@ -254,14 +254,14 @@
     },
     "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/exigences": {
       "baseline": "993084bd9a19bfc0",
-      "current": "1ea342351f07822f",
+      "current": "eb60b0b55d273640",
       "status": "changed",
       "acceptedOn": "2026-10-30",
       "changedOn": "2026-11-11"
     },
     "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/invitation/2026": {
       "baseline": "55d611ef06aa622a",
-      "current": "d080ae737ec2c038",
+      "current": "523114d5e1b64de2",
       "status": "changed",
       "acceptedOn": "2026-10-28",
       "changedOn": "2026-11-19"

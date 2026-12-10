@@ -1,7 +1,14 @@
 {
   "source": "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json",
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-10",
   "rounds": [
+    {
+      "number": 458,
+      "date": "2026-12-09",
+      "type": "Canadian Experience Class",
+      "invited": 6000,
+      "crs": 550
+    },
     {
       "number": 457,
       "date": "2026-12-07",
@@ -169,13 +176,6 @@
       "type": "Transport Occupations",
       "invited": 300,
       "crs": 470
-    },
-    {
-      "number": 433,
-      "date": "2026-08-06",
-      "type": "French-Language proficiency",
-      "invited": 5000,
-      "crs": 391
     }
   ],
   "pool": {
