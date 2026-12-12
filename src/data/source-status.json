@@ -82,8 +82,9 @@
     "https://www.alberta.ca/dedicated-health-care-pathway": {
       "baseline": "8e19d3e85b2bb20a",
       "current": "8e19d3e85b2bb20a",
-      "status": "unchanged",
-      "acceptedOn": "2026-10-28"
+      "status": "unreachable",
+      "acceptedOn": "2026-10-28",
+      "unreachableSince": "2026-12-12"
     },
     "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html": {
       "baseline": "cdd268f7d0cbf753",
@@ -202,7 +203,7 @@
     },
     "https://www.immigratenwt.ca/expression-interest": {
       "baseline": "ad42bd5511ae4d65",
-      "current": "4abc408fc49fde04",
+      "current": "0ef29aee01de9bd9",
       "status": "changed",
       "acceptedOn": "2026-10-28",
       "changedOn": "2026-12-08"
@@ -248,9 +249,10 @@
     },
     "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-experience-quebecoise": {
       "baseline": "88d21f2dd9407831",
-      "current": "88d21f2dd9407831",
-      "status": "unchanged",
-      "acceptedOn": "2026-11-09"
+      "current": "0ddec1765407d175",
+      "status": "changed",
+      "acceptedOn": "2026-11-09",
+      "changedOn": "2026-12-12"
     },
     "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/exigences": {
       "baseline": "993084bd9a19bfc0",
@@ -269,36 +271,31 @@
     "https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/saskatchewan-immigrant-nominee-program/browse-sinp-programs/applicants-international-skilled-workers/international-skilled-worker-occupations-in-demand": {
       "baseline": "30a2044422df59b5",
       "current": "30a2044422df59b5",
-      "status": "unreachable",
-      "acceptedOn": "2026-10-28",
-      "unreachableSince": "2026-12-11"
+      "status": "unchanged",
+      "acceptedOn": "2026-10-28"
     },
     "https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/saskatchewan-immigrant-nominee-program/browse-sinp-programs/applicants-international-skilled-workers/international-skilled-worker-with-employment-offer": {
       "baseline": "4bc9621972e49a72",
       "current": "7914a720394bf2a0",
-      "status": "unreachable",
+      "status": "changed",
       "acceptedOn": "2026-10-28",
-      "changedOn": "2026-11-18",
-      "unreachableSince": "2026-12-11"
+      "changedOn": "2026-12-12"
     },
     "https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/saskatchewan-immigrant-nominee-program/browse-sinp-programs/applicants-international-skilled-workers/sinp-innovation-tech-talent-pathway": {
       "baseline": "c0110819067270fe",
       "current": "c0110819067270fe",
-      "status": "unreachable",
-      "unreachableSince": "2026-12-11"
+      "status": "unchanged"
     },
     "https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/saskatchewan-immigrant-nominee-program/browse-sinp-programs/applicants-with-saskatchewan-experience/students": {
       "baseline": "5551368a962df895",
       "current": "5551368a962df895",
-      "status": "unreachable",
-      "acceptedOn": "2026-10-28",
-      "unreachableSince": "2026-12-11"
+      "status": "unchanged",
+      "acceptedOn": "2026-10-28"
     },
     "https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/sinp-healthcare/health-talent-pathway": {
       "baseline": "e5b5415922dcd431",
       "current": "e5b5415922dcd431",
-      "status": "unreachable",
-      "unreachableSince": "2026-12-11"
+      "status": "unchanged"
     },
     "https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply": {
       "baseline": "a2df19aece76620b",
