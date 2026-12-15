@@ -1,7 +1,14 @@
 {
   "source": "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json",
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-15",
   "rounds": [
+    {
+      "number": 459,
+      "date": "2026-12-14",
+      "type": "Skilled Military Recruits",
+      "invited": 2,
+      "crs": 367
+    },
     {
       "number": 458,
       "date": "2026-12-09",
@@ -169,93 +176,86 @@
       "type": "Provincial Nominee Program",
       "invited": 442,
       "crs": 760
-    },
-    {
-      "number": 434,
-      "date": "2026-08-07",
-      "type": "Transport Occupations",
-      "invited": 300,
-      "crs": 470
     }
   ],
   "pool": {
-    "asOf": "2026-12-06",
-    "total": 235802,
+    "asOf": "2026-12-13",
+    "total": 234258,
     "bands": [
       {
         "min": 601,
         "max": 1200,
-        "count": 779
+        "count": 589
       },
       {
         "min": 501,
         "max": 600,
-        "count": 46437
+        "count": 44212
       },
       {
         "min": 491,
         "max": 500,
-        "count": 11233
+        "count": 11333
       },
       {
         "min": 481,
         "max": 490,
-        "count": 12618
+        "count": 12741
       },
       {
         "min": 471,
         "max": 480,
-        "count": 15352
+        "count": 15459
       },
       {
         "min": 461,
         "max": 470,
-        "count": 14302
+        "count": 14353
       },
       {
         "min": 451,
         "max": 460,
-        "count": 12932
+        "count": 13022
       },
       {
         "min": 441,
         "max": 450,
-        "count": 11828
+        "count": 11861
       },
       {
         "min": 431,
         "max": 440,
-        "count": 11329
+        "count": 11422
       },
       {
         "min": 421,
         "max": 430,
-        "count": 10270
+        "count": 10415
       },
       {
         "min": 411,
         "max": 420,
-        "count": 9932
+        "count": 10100
       },
       {
         "min": 401,
         "max": 410,
-        "count": 9817
+        "count": 9977
       },
       {
         "min": 351,
         "max": 400,
-        "count": 45586
+        "count": 45479
       },
       {
         "min": 301,
         "max": 350,
-        "count": 16290
+        "count": 16253
       },
       {
         "min": 0,
         "max": 300,
-        "count": 7097
+        "count": 7042
       }
     ]
   }
