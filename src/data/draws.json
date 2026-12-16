@@ -1,7 +1,14 @@
 {
   "source": "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json",
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-16",
   "rounds": [
+    {
+      "number": 460,
+      "date": "2026-12-16",
+      "type": "French-Language proficiency",
+      "invited": 3000,
+      "crs": 424
+    },
     {
       "number": 459,
       "date": "2026-12-14",
@@ -169,13 +176,6 @@
       "type": "Canadian Experience Class",
       "invited": 1000,
       "crs": 523
-    },
-    {
-      "number": 435,
-      "date": "2026-08-17",
-      "type": "Provincial Nominee Program",
-      "invited": 442,
-      "crs": 760
     }
   ],
   "pool": {

@@ -279,7 +279,12 @@
   },
   {
     "date": "2026-12-16",
-    "rounds": [],
-    "changed": []
+    "rounds": [
+      460
+    ],
+    "changed": [
+      "https://immigratemanitoba.com/draws/",
+      "https://www.gov.nl.ca/immigration/invitations-to-apply-updates/"
+    ]
   }
 ]
