@@ -1,7 +1,14 @@
 {
   "source": "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "rounds": [
+    {
+      "number": 461,
+      "date": "2026-12-17",
+      "type": "Researchers with Canadian Work Experience",
+      "invited": 500,
+      "crs": 518
+    },
     {
       "number": 460,
       "date": "2026-12-16",
@@ -169,13 +176,6 @@
       "type": "French-Language proficiency",
       "invited": 5000,
       "crs": 382
-    },
-    {
-      "number": 436,
-      "date": "2026-08-18",
-      "type": "Canadian Experience Class",
-      "invited": 1000,
-      "crs": 523
     }
   ],
   "pool": {
