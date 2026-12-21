@@ -20,21 +20,24 @@
     "https://immigratemanitoba.com/draws/": {
       "baseline": "67a0d680aafb51ae",
       "current": "9a0b59dbf36a9b5c",
-      "status": "changed",
+      "status": "unreachable",
       "acceptedOn": "2026-11-09",
-      "changedOn": "2026-12-20"
+      "changedOn": "2026-12-20",
+      "unreachableSince": "2026-12-21"
     },
     "https://immigratemanitoba.com/immigrate/ies/graduate-internship/eligibility/": {
       "baseline": "0559fca390fd1558",
       "current": "0559fca390fd1558",
-      "status": "unchanged",
-      "acceptedOn": "2026-10-28"
+      "status": "unreachable",
+      "acceptedOn": "2026-10-28",
+      "unreachableSince": "2026-12-21"
     },
     "https://immigratemanitoba.com/mpnp/skilled-worker/swm/eligibility/": {
       "baseline": "90301a71ab114344",
       "current": "90301a71ab114344",
-      "status": "unchanged",
-      "acceptedOn": "2026-10-28"
+      "status": "unreachable",
+      "acceptedOn": "2026-10-28",
+      "unreachableSince": "2026-12-21"
     },
     "https://liveinnovascotia.com/express-entry": {
       "baseline": "e2559b16bf8ef81c",
@@ -184,29 +187,31 @@
     "https://www.gov.nl.ca/immigration/files/4.-Express-Entry-Skilled-Worker-Category-Eligibility-Criteria.pdf": {
       "baseline": "a6303c04c84deb20",
       "current": "a6303c04c84deb20",
-      "status": "unchanged",
-      "acceptedOn": "2026-10-28"
+      "status": "unreachable",
+      "acceptedOn": "2026-10-28",
+      "unreachableSince": "2026-12-21"
     },
     "https://www.gov.nl.ca/immigration/files/4.-International-Graduate-Eligibility-Criteria.pdf": {
       "baseline": "0050406a32e59d30",
       "current": "0050406a32e59d30",
-      "status": "unchanged",
-      "acceptedOn": "2026-10-28"
+      "status": "unreachable",
+      "acceptedOn": "2026-10-28",
+      "unreachableSince": "2026-12-21"
     },
     "https://www.gov.nl.ca/immigration/invitations-to-apply-updates/": {
       "baseline": "f15094bedc3a2cdb",
       "current": "6880f6cf1a5c898d",
-      "status": "changed",
+      "status": "unreachable",
       "acceptedOn": "2026-11-09",
-      "changedOn": "2026-12-18"
+      "changedOn": "2026-12-18",
+      "unreachableSince": "2026-12-21"
     },
     "https://www.immigratenwt.ca/expression-interest": {
       "baseline": "ad42bd5511ae4d65",
       "current": "fbca31da08cb6b19",
-      "status": "unreachable",
+      "status": "changed",
       "acceptedOn": "2026-10-28",
-      "changedOn": "2026-12-08",
-      "unreachableSince": "2026-12-20"
+      "changedOn": "2026-12-21"
     },
     "https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates": {
       "baseline": "645a25d200a5487d",
@@ -224,7 +229,7 @@
     },
     "https://www.princeedwardisland.ca/en/information/office-of-immigration/international-graduates": {
       "baseline": "a6a55e86686f2815",
-      "current": "c43f1a4920ba8027",
+      "current": "2a380c96afae801e",
       "status": "changed",
       "changedOn": "2026-12-17"
     },
