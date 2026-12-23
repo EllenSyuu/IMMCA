@@ -20,21 +20,24 @@
     "https://immigratemanitoba.com/draws/": {
       "baseline": "67a0d680aafb51ae",
       "current": "9a0b59dbf36a9b5c",
-      "status": "changed",
+      "status": "unreachable",
       "acceptedOn": "2026-11-09",
-      "changedOn": "2026-12-22"
+      "changedOn": "2026-12-22",
+      "unreachableSince": "2026-12-23"
     },
     "https://immigratemanitoba.com/immigrate/ies/graduate-internship/eligibility/": {
       "baseline": "0559fca390fd1558",
       "current": "0559fca390fd1558",
-      "status": "unchanged",
-      "acceptedOn": "2026-10-28"
+      "status": "unreachable",
+      "acceptedOn": "2026-10-28",
+      "unreachableSince": "2026-12-23"
     },
     "https://immigratemanitoba.com/mpnp/skilled-worker/swm/eligibility/": {
       "baseline": "90301a71ab114344",
       "current": "90301a71ab114344",
-      "status": "unchanged",
-      "acceptedOn": "2026-10-28"
+      "status": "unreachable",
+      "acceptedOn": "2026-10-28",
+      "unreachableSince": "2026-12-23"
     },
     "https://liveinnovascotia.com/express-entry": {
       "baseline": "e2559b16bf8ef81c",
@@ -223,7 +226,7 @@
     },
     "https://www.princeedwardisland.ca/en/information/office-of-immigration/international-graduates": {
       "baseline": "a6a55e86686f2815",
-      "current": "315ec1d1088a9323",
+      "current": "a97c35ab483c284f",
       "status": "changed",
       "changedOn": "2026-12-17"
     },
@@ -248,7 +251,7 @@
     },
     "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-experience-quebecoise": {
       "baseline": "88d21f2dd9407831",
-      "current": "0ddec1765407d175",
+      "current": "e877d39bdc127d44",
       "status": "changed",
       "acceptedOn": "2026-11-09",
       "changedOn": "2026-12-12"
@@ -293,8 +296,9 @@
     },
     "https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/sinp-healthcare/health-talent-pathway": {
       "baseline": "e5b5415922dcd431",
-      "current": "e5b5415922dcd431",
-      "status": "unchanged"
+      "current": "22d119c8fb99e2d9",
+      "status": "changed",
+      "changedOn": "2026-12-23"
     },
     "https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply": {
       "baseline": "a2df19aece76620b",

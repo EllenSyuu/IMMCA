@@ -331,5 +331,12 @@
       "https://immigratemanitoba.com/draws/",
       "https://www.gov.nl.ca/immigration/invitations-to-apply-updates/"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "rounds": [],
+    "changed": [
+      "https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/sinp-healthcare/health-talent-pathway"
+    ]
   }
 ]
