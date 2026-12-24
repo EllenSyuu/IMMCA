@@ -20,24 +20,21 @@
     "https://immigratemanitoba.com/draws/": {
       "baseline": "67a0d680aafb51ae",
       "current": "9a0b59dbf36a9b5c",
-      "status": "unreachable",
+      "status": "changed",
       "acceptedOn": "2026-11-09",
-      "changedOn": "2026-12-22",
-      "unreachableSince": "2026-12-23"
+      "changedOn": "2026-12-24"
     },
     "https://immigratemanitoba.com/immigrate/ies/graduate-internship/eligibility/": {
       "baseline": "0559fca390fd1558",
       "current": "0559fca390fd1558",
-      "status": "unreachable",
-      "acceptedOn": "2026-10-28",
-      "unreachableSince": "2026-12-23"
+      "status": "unchanged",
+      "acceptedOn": "2026-10-28"
     },
     "https://immigratemanitoba.com/mpnp/skilled-worker/swm/eligibility/": {
       "baseline": "90301a71ab114344",
       "current": "90301a71ab114344",
-      "status": "unreachable",
-      "acceptedOn": "2026-10-28",
-      "unreachableSince": "2026-12-23"
+      "status": "unchanged",
+      "acceptedOn": "2026-10-28"
     },
     "https://liveinnovascotia.com/express-entry": {
       "baseline": "e2559b16bf8ef81c",
@@ -226,7 +223,7 @@
     },
     "https://www.princeedwardisland.ca/en/information/office-of-immigration/international-graduates": {
       "baseline": "a6a55e86686f2815",
-      "current": "a97c35ab483c284f",
+      "current": "ff63fc8a046dfc02",
       "status": "changed",
       "changedOn": "2026-12-17"
     },
