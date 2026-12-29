@@ -223,13 +223,13 @@
     },
     "https://www.princeedwardisland.ca/en/information/office-of-immigration/international-graduates": {
       "baseline": "a6a55e86686f2815",
-      "current": "7afdc9ac5d12cea4",
+      "current": "f92e6c7d9c4ff266",
       "status": "changed",
       "changedOn": "2026-12-17"
     },
     "https://www.princeedwardisland.ca/en/topic/expression-of-interest": {
       "baseline": "d649d7f5a4cea344",
-      "current": "ac61f18f0a891cda",
+      "current": "bea3426465b0109c",
       "status": "changed",
       "changedOn": "2026-12-17"
     },
@@ -255,7 +255,7 @@
     },
     "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/exigences": {
       "baseline": "993084bd9a19bfc0",
-      "current": "7a682623e28ddf03",
+      "current": "f51c55646fc61efb",
       "status": "changed",
       "acceptedOn": "2026-10-30",
       "changedOn": "2026-11-11"
